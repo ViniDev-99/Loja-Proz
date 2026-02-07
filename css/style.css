@@ -1,0 +1,75 @@
+:root {
+    --Verde: #1db954;
+    --cinza-dark: #020101;
+    --cinza-ligth: #87e21e;
+    --branco: white;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cinza-dark);
+    color: var(--branco);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.pesquisa-button img{
+    width:18px;
+    height:18px;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+.header {
+    background-color:var (--cinza-ligth);
+    border-bottom: 2px solid var(--verde);
+}
+.header-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo span {
+    color: var(--verde);
+}
+.menu a {
+    display:flex;
+    gap: 1rem;
+}
+.menu a {
+    text-decoration: none;
+    color: var(--branco);
+    transition: 0.3s;
+}
+.menu a :hover {
+    color: var(--verde);
+}
+.pesquisa.selection {
+    margin: 1rem 0;
+}
+.pesquisa-conteudo {
+    display: flex;
+    justify-content: center;
+    gap:1rem;
+}
+.pesquisa-conteudo input {
+    width: 60%;
+    padding: 0.7rem;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+.pesquisa-button {
+    background-color: var(--verde);
+    border:none;
+    width:45px;
+    border-radius: 50%;
+    cursor:pointer;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
